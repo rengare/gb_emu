@@ -1,0 +1,11 @@
+[package]
+name    = "wasm"
+version.workspace = true
+edition.workspace = true
+
+[lib]
+name      = "wasm"
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+gb_core = { workspace = true }

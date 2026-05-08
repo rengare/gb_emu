@@ -1,0 +1,21 @@
+[workspace]
+members = [
+    "core",    # gb_core  – shared emulator library
+    "desktop", # desktop  – native binary
+    "wasm",    # wasm     – WebAssembly target
+]
+resolver = "2"
+
+# ---------------------------------------------------------------------------
+# Workspace-wide dependency table.
+# Member crates can inherit these with:  foo = { workspace = true }
+# ---------------------------------------------------------------------------
+[workspace.dependencies]
+gb_core = { path = "core" }
+
+# ---------------------------------------------------------------------------
+# Shared metadata inherited by every member via:  [package] … inherit = true
+# ---------------------------------------------------------------------------
+[workspace.package]
+version = "0.1.0"
+edition = "2024"

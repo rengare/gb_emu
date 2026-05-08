@@ -1,0 +1,19 @@
+# ── Rust / Cargo ──────────────────────────────────────────────────────────────
+/target/
+Cargo.lock          # omit for libraries; keep for binaries if you prefer
+**/*.rs.bk          # rustfmt backup files
+
+# ── WebAssembly build artefacts ───────────────────────────────────────────────
+/wasm/pkg/          # wasm-pack output
+/wasm/target/
+
+# ── IDE / editor ──────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.iml
+*.sw?               # vim swap files
+.DS_Store           # macOS metadata
+
+# ── Environment & secrets ─────────────────────────────────────────────────────
+.env
+.env.*

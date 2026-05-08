@@ -1,0 +1,9 @@
+[package]
+name    = "gb_core"
+version.workspace = true
+edition.workspace = true
+
+[lib]
+name = "gb_core"
+
+[dependencies]

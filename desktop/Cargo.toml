@@ -1,0 +1,10 @@
+[package]
+name    = "desktop"
+version.workspace = true
+edition.workspace = true
+
+[[bin]]
+name = "desktop"
+
+[dependencies]
+gb_core = { workspace = true }
